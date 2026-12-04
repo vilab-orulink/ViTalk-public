@@ -1,15 +1,15 @@
 {
-  "version": "0.6.23",
-  "notes": "ViTalk v0.6.23：插件原生圆角浮窗、飞书v0.1.8支持、插件商店组织迁移兼容、语音状态与模型连接修复。",
-  "pub_date": "2026-11-12T08:35:58.060240Z",
+  "version": "0.6.24",
+  "notes": "## ViTalk v0.6.24 · Windows x64\n\n- **快捷键**：支持独立功能键 F1–F24 和 Windows F12，录音时可用 Esc 取消。\n- **听写**：优化长录音结束和弱网补传，改进快速启录时的开头音频保留。历史转录重试与进行中的录音独立处理。\n- **润色与投递**：更新听写润色规则，修复部分正常结果被误回退，以及取消录音后仍可能出现粘贴的问题。\n- **插件与设置**：插件可自动准备所需原生组件，确认浮窗支持回车提交。修复切回本机服务后无法添加语音模型的问题。\n- **首页**：统一语音输入与语音指令卡片的展示，修复已写字数归零重播。\r\n- **Windows 启动**：修复创建辅助窗口时可能发生的启动崩溃。",
+  "pub_date": "2026-12-04T12:33:09Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/vilab-orulink/ViTalk-public/releases/download/v0.6.23/ViTalk_0.6.23_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK2NUNENKbGZ1Vm96V09WK0pvalhNY0d4RWo4UVlYT2dpQnk3aWhNSDl0RFYyOVpPTTYwZzAzRWxDcmdvRTZsd3liR09VVGtTbXhKT0FLWlRBM1F2T2pLQnFwS0ZGSWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NDcyMzU5CWZpbGU6VmlUYWxrXzAuNi4yM194NjQtc2V0dXAuZXhlCklRcXhuNHJ5K2NCaDlVV2twdWZYcC9XTGNEb05NMFdaaTJDTlhuQUpHREY4MkZmOW5iMTJxd1lDd2RSRWFDUmJxUjloSXRhcE5EMHhGbUJxeFhiVERnPT0K"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK2NUNENKbGZ1Vm5scXU0K1lKcEJJakpkS2dOQnd4eDBOYkgyaFFkT1IxVmJXbkhaRnFQaFFYZU5IRXhrdlZ5WU1teHduaVZ6Mzk2Ym5DNjZuN1dsZzZvby84S1U3THdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg3NDc2CWZpbGU6VmlUYWxrXzAuNi4yNF94NjQtc2V0dXAuZXhlCkp3RWtFbXNCSnNGRlF6RGZnYW1hUmNPTEsyUkpmd3dOOHNMeENhNVpNaWY3WlNMNFk3eTNINnNBdUR0R2xBYXhzenJLcUxucXhTdGRub0tEWEVaeENBPT0K",
+      "url": "https://github.com/vilab-orulink/ViTalk-public/releases/download/v0.6.24/ViTalk_0.6.24_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "url": "https://github.com/vilab-orulink/ViTalk-public/releases/download/v0.6.23/ViTalk_0.6.23_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK2NUNENKbGZ1Vm96V09WK0pvalhNY0d4RWo4UVlYT2dpQnk3aWhNSDl0RFYyOVpPTTYwZzAzRWxDcmdvRTZsd3liR09VVGtTbXhKT0FLWlRBM1F2T2pLQnFwS0ZGSWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NDcyMzU5CWZpbGU6VmlUYWxrXzAuNi4yM194NjQtc2V0dXAuZXhlCklRcXhuNHJ5K2NCaDlVV2twdWZYcC9XTGNEb05NMFdaaTJDTlhuQUpHREY4MkZmOW5iMTJxd1lDd2RSRWFDUmJxUjloSXRhcE5EMHhGbUJxeFhiVERnPT0K"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK2NUNENKbGZ1Vm5scXU0K1lKcEJJakpkS2dOQnd4eDBOYkgyaFFkT1IxVmJXbkhaRnFQaFFYZU5IRXhrdlZ5WU1teHduaVZ6Mzk2Ym5DNjZuN1dsZzZvby84S1U3THdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg3NDc2CWZpbGU6VmlUYWxrXzAuNi4yNF94NjQtc2V0dXAuZXhlCkp3RWtFbXNCSnNGRlF6RGZnYW1hUmNPTEsyUkpmd3dOOHNMeENhNVpNaWY3WlNMNFk3eTNINnNBdUR0R2xBYXhzenJLcUxucXhTdGRub0tEWEVaeENBPT0K",
+      "url": "https://github.com/vilab-orulink/ViTalk-public/releases/download/v0.6.24/ViTalk_0.6.24_x64-setup.exe"
     }
   }
 }
